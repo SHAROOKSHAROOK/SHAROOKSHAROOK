@@ -1,4 +1,4 @@
-# Hi, I'm YOUR NAME 👋
+# Hi, I'm SHAROOK KHAN A 👋
 
 - 🎓 Beginner in programming  
 - 💻 Learning Java, C, DSA  
